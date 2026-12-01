@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+keystore.properties
+*.p12
+*.jks
+app/google-services.json
+node_modules/
+*-debug.log
+
+
+/Kakei.apk
